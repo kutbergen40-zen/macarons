@@ -1,0 +1,64 @@
+.category-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.category-section h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.category-grid {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto; /* Мобилдикте оңго-солго жылдыруу үчүн */
+    padding-bottom: 20px;
+    justify-content: center;
+}
+
+/* Карточканын дизайны */
+.category-card {
+    min-width: 140px;
+    height: 180px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    color: white;
+    /* Кызыл градиент фон */
+    background: linear-gradient(135deg, #ff7e8d 0%, #ff1e3d 100%);
+}
+
+.category-card:hover {
+    transform: scale(1.05);
+}
+
+.category-name {
+    font-weight: bold;
+    font-size: 16px;
+    text-align: left;
+    z-index: 2;
+}
+
+.category-img {
+    width: 110%;
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    object-fit: contain;
+    z-index: 1;
+}
+
+/* Ар бир карточкага башкача түс берүү үчүн (милдеттүү эмес) */
+.category-card:nth-child(even) {
+    background: linear-gradient(135deg, #ff1e3d 0%, #e11d48 100%);
+}

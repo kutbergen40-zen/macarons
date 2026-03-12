@@ -1,0 +1,107 @@
+/* Жалпы контейнер */
+.header-container {
+    width: 100%;
+    font-family: sans-serif;
+    background-color: white;
+}
+
+/* Үстүнкү кызыл тилке */
+.top-bar {
+    background-color: #E11D48;
+    color: white;
+    font-size: 12px;
+    padding: 8px 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Негизги навигация тилкеси */
+.main-header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Элементтерди четке түртөт */
+    border-bottom: 1px solid #eee;
+}
+
+/* Логотип */
+.logo {
+    color: #E11D48;
+    font-size: 24px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+/* Меню (Home, Product ж.б.) */
+.nav-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.arrow {
+    font-size: 8px;
+    margin-left: 4px;
+}
+
+/* Оң жактагы блок (Search + Icons) */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Издөө талаасы */
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    background-color: #f3f4f6;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    outline: none;
+    width: 180px;
+}
+
+/* Иконкалар */
+.icon-group {
+    display: flex;
+    gap: 15px;
+    color: #555;
+    align-items: center;
+}
+
+.icon-item {
+    cursor: pointer;
+    position: relative;
+}
+
+/* Корзинадагы кызыл сан (Badge) */
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #E11D48;
+    color: white;
+    font-size: 10px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

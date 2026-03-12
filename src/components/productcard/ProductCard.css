@@ -1,0 +1,69 @@
+.card {
+    background: white;
+    border-radius: 20px;
+    width: 220px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: relative;
+    font-family: sans-serif;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.heart-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #ff4d4d;
+    cursor: pointer;
+}
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.stars {
+    color: #ffcc00;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Оң жактагы кызыл бурч жана себет баскычы */
+.add-to-cart {
+    background-color: #E11D48;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 15px 0 20px 0; /* Формасы сүрөттөгүдөй */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    cursor: pointer;
+}
